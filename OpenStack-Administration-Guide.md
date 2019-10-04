@@ -26,6 +26,11 @@ Working with keys
 -------------------------
 <li> <a href="https://github.com/blrk/OpenStack-labs.io/blob/master/keypairs.md">Create and manage keypairs</a> </li>
 
+<div align="center" >
+<h2>Glance</h2> 
+<img height=50 width=50 src="https://github.com/blrk/OpenStack-labs.io/blob/master/glance/img/glance.png"/>
+</div>
+
 Working with images
 -------------------------
 <li> <a href="https://github.com/blrk/OpenStack-labs.io/tree/master/glance">Create and manage images</a> </li>
