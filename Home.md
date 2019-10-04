@@ -17,6 +17,7 @@ Keystone
 </td>
 </tr>
 </table>
+
 Working with domains
 -------------------------
 <li> <a href="https://github.com/blrk/OpenStack-labs.io/blob/master/domain.md">How to use OpenStack domains</a> </li>
