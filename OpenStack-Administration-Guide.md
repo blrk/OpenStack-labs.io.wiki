@@ -11,7 +11,7 @@ how to login into the cloud.csekits.edu
 <h2>Keystone</h2> 
 </td>
 <td>
-<img src=""/> 
+<img src="https://github.com/blrk/OpenStack-labs.io/blob/master/keystone/img/keystone.png"/> 
 </td>
 </tr>
 </table>
