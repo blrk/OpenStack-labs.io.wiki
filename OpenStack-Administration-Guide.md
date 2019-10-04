@@ -2,7 +2,7 @@ Welcome to the OpenStack-labs.io. This is a step by step guide to work in the Op
 
 <div align="center" >
 <h2>Keystone</h2> 
-<img height=50 width=50 src="https://github.com/blrk/OpenStack-labs.io/blob/master/keystone/img/keystone.png"/>
+<img height=50 width=50 src="https://github.com/blrk/OpenStack-labs.io/blob/master/keystone/img/OpenStackLogo_2016.svg.png"/>
 </div>
 
 how to login into the cloud.csekits.edu
