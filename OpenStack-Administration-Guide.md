@@ -35,6 +35,11 @@ Working with images
 -------------------------
 <li> <a href="https://github.com/blrk/OpenStack-labs.io/tree/master/glance">Create and manage images</a> </li>
 
+<div align="center" >
+<h2>Neutron</h2> 
+<img height=50 width=50 src="https://github.com/blrk/OpenStack-labs.io/blob/master/neutron/img/OpenStack_Project_Neutron_mascot.jpg"/>
+</div>
+
 Working with OpenStack Network
 -------------------------
 <li> <a href="https://github.com/blrk/OpenStack-labs.io/tree/master/neutron">Create and manage network, subnet, router and security groups</a> </li>
