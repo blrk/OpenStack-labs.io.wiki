@@ -42,7 +42,7 @@ Working with OpenStack Network
 <li> <a href="https://github.com/blrk/OpenStack-labs.io/tree/master/neutron">Create and manage network, subnet, router and security groups</a> </li>
 
 <div align="center" >
-<img height=75 width=200 src="https://github.com/blrk/OpenStack-labs.io/blob/master/nova/img/OpenStack_Project_Nova_Horizontal.png"/>
+<img height=100 width=250 src="https://github.com/blrk/OpenStack-labs.io/blob/master/nova/img/OpenStack_Project_Nova_Horizontal.png"/>
 </div>
 
 
