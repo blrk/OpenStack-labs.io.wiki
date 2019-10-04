@@ -36,7 +36,7 @@ Working with images
 
 <div align="center" >
 <h2>Neutron</h2> 
-<img height=50 width=50 src="https://github.com/blrk/OpenStack-labs.io/blob/master/neutron/img/OpenStack_Project_Neutron_mascot.jpg"/>
+<img height=100 width=250 src="https://github.com/blrk/OpenStack-labs.io/blob/master/glance/img/OpenStack_Project_Glance_horizontal.jpg"/>
 </div>
 
 Working with OpenStack Network
