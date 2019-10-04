@@ -1,5 +1,10 @@
 Welcome to the OpenStack-labs.io. This is a step by step guide to work in the OpenStack cloud envionment and helps you to prepare for OpenStack certification
 
+<div align="center" >
+<h2>Keystone</h2> 
+<img height=50 width=50 src="https://github.com/blrk/OpenStack-labs.io/blob/master/keystone/img/keystone.png"/>
+</div>
+
 how to login into the cloud.csekits.edu
 ------------------------------------------
 <li>Login steps for cloud.csekits.edu <a href="https://github.com/blrk/OpenStack-labs.io/tree/master/cloud.csekits.edu">Click Here...</a></li>
