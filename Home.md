@@ -1,7 +1,7 @@
 Welcome to the OpenStack-labs.io wiki!
 
 ---------------------------
-<ul>This is a setp by step guide to work in the OpenStack cloud envionment and helps you to prepare for OpenStack certification</ul>
+This is a step by step guide to work in the OpenStack cloud envionment and helps you to prepare for OpenStack certification
 
 how to login into the cloud.csekits.edu
 ------------------------------------------
