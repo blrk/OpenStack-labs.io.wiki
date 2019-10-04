@@ -10,8 +10,7 @@ how to login into the cloud.csekits.edu
 <li>No Access to the above cloud then how to setup a test cloud envionment <a href="https://www.youtube.com/playlist?list=PL_L7Fmo4uJiPE4lpDCUx0M9i1ZHEQ8eb5">Click Here...</a></li>
 
 <div align="center" >
-<h2>Keystone</h2> 
-<img height=50 width=50 src="https://github.com/blrk/OpenStack-labs.io/blob/master/keystone/img/OpenStack_Project_Keystone_Horizontal.png"/>
+<img height=100 width=200 src="https://github.com/blrk/OpenStack-labs.io/blob/master/keystone/img/OpenStack_Project_Keystone_Horizontal.png"/>
 </div>
 
 Working with domains
