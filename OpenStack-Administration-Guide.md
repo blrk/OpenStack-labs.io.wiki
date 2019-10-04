@@ -5,20 +5,9 @@ how to login into the cloud.csekits.edu
 <li>Login steps for cloud.csekits.edu <a href="https://github.com/blrk/OpenStack-labs.io/tree/master/cloud.csekits.edu">Click Here...</a></li>
 <li>No Access to the above cloud then how to setup a test cloud envionment <a href="https://www.youtube.com/playlist?list=PL_L7Fmo4uJiPE4lpDCUx0M9i1ZHEQ8eb5">Click Here...</a></li>
 
-<div style="center">
+<div align="center">
 <h2>Keystone</h2> 
 <img height=50 width=50 src="https://github.com/blrk/OpenStack-labs.io/blob/master/keystone/img/keystone.png"/>
-</div>
-<table  border="none">
-<tr>
-<td >
-<h2>Keystone</h2> 
-</td>
-<td >
-<img height=50 width=50 src="https://github.com/blrk/OpenStack-labs.io/blob/master/keystone/img/keystone.png"/> 
-</td>
-</tr>
-</table>
 </div>
 
 Working with domains
