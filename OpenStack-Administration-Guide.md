@@ -45,6 +45,22 @@ Working with OpenStack Network
 <img height=100 width=250 src="https://github.com/blrk/OpenStack-labs.io/blob/master/nova/img/OpenStack_Project_Nova_Horizontal.png"/>
 </div>
 
+<div align="center" >
+<img height=100 width=250 src="https://github.com/blrk/OpenStack-labs.io/blob/master/horizon/img/OpenStack_Project_Horizon_horizontal.png"/>
+</div>
 
+<div align="center" >
+<img height=100 width=250 src="https://github.com/blrk/OpenStack-labs.io/blob/master/cinder/img/OpenStack_Project_Cinder_horizontal.png"/>
+</div>
 
+<div align="center" >
+<img height=100 width=250 src="https://github.com/blrk/OpenStack-labs.io/blob/master/swift/img/OpenStack_Project_Swift_horizontal.png"/>
+</div>
 
+<div align="center" >
+<img height=100 width=250 src="https://github.com/blrk/OpenStack-labs.io/blob/master/heat/img/OpenStack_Project_Heat_horizontal.png"/>
+</div>
+
+<div align="center" >
+<img height=100 width=250 src="https://github.com/blrk/OpenStack-labs.io/blob/master/telemetry/img/OpenStack_Project_Telemetry_horizontal.png"/>
+</div>
