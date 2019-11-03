@@ -41,10 +41,11 @@ Working with OpenStack Network
 -------------------------
 <li> <a href="https://github.com/blrk/OpenStack-labs.io/tree/master/neutron">Create and manage network, subnet, router and security groups</a> </li>
 
-Working with OpenStack Compute
--------------------------
 <div align="center" >
 <img height=100 width=250 src="https://github.com/blrk/OpenStack-labs.io/blob/master/nova/img/OpenStack_Project_Nova_Horizontal.png"/>
+
+Working with OpenStack Compute
+-------------------------
 <li><a href="https://github.com/blrk/OpenStack-labs.io/blob/master/nova/img/README.md">Working with Flavors</a></li>
 </div>
 
