@@ -47,7 +47,7 @@ Working with OpenStack Network
 
 Working with OpenStack Compute
 -------------------------
-<li><a href="https://github.com/blrk/OpenStack-labs.io/blob/master/nova/img/README.md">Working with Flavors</a></li>
+<li><a href="https://github.com/blrk/OpenStack-labs.io/blob/master/nova/img/README.md">Creating and Managing Flavors</a></li>
 
 <div align="center" >
 <img height=100 width=250 src="https://github.com/blrk/OpenStack-labs.io/blob/master/horizon/img/OpenStack_Project_Horizon_horizontal.png"/>
