@@ -7,5 +7,6 @@
 <b>Neutron</b><br>
 <a href="https://github.com/blrk/OpenStack-labs.io/tree/master/neutron">Network, subnet, router and security groups</a><br>
 <b>Nova</b><br>
+<a href="https://github.com/blrk/OpenStack-labs.io/blob/master/nova/img/README.md">Flavors</a><br>
 <b>Cinder</b><br>
 <b>Swift</b><br>
