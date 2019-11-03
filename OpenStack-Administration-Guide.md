@@ -43,6 +43,7 @@ Working with OpenStack Network
 
 <div align="center" >
 <img height=100 width=250 src="https://github.com/blrk/OpenStack-labs.io/blob/master/nova/img/OpenStack_Project_Nova_Horizontal.png"/>
+<li><a href="https://github.com/blrk/OpenStack-labs.io/blob/master/nova/img/README.md">Working with Flavors</a></li>
 </div>
 
 <div align="center" >
